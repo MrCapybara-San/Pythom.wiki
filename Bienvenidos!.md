@@ -1,0 +1,1 @@
+Bienvenidos a todos, si llegaron aquí es porque quieren aprender Python y la mayoría de guías están en ingles o si usan codédex se darán cuenta que esta en ingles, este GitHub va a ser para aquellos que todavía no tienen un nivel avanzado en ingles así que siéntanse bienvenidos y acompáñenme en esta hermosa aventura!!!
